@@ -535,3 +535,38 @@ footer {
     gap: 18px;
   }
 }
+/* TRUST STRIP */
+.trust-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 28px 8%;
+  background: #f1f6fa;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.trust-item span {
+  color: #168bd0;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.trust-item p {
+  color: #142b4a;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .trust-strip {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
