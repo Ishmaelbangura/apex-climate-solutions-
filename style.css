@@ -440,3 +440,20 @@ footer {
   margin-top: 28px !important;
   font-size: 14px !important;
 }
+/* CONTACT BUTTON */
+.contact .primary-button {
+  display: inline-block;
+  background: #168bd2;
+  color: white;
+  padding: 17px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.contact .primary-button:hover {
+  background: #106fae;
+  transform: translateY(-2px);
+}
