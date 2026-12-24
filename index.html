@@ -178,10 +178,17 @@
 </body>
 </html>
 .review-card {
-  background: #ffffff !important;
-  padding: 30px !important;
-  border: 2px solid #168bd0 !important;
-  border-radius: 12px !important;
-  display: block !important;
+  background: #ffffff;
+  padding: 32px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  display: block;
   min-height: 200px;
+  box-shadow: 0 8px 24px rgba(20, 43, 74, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(20, 43, 74, 0.10);
 }
