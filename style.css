@@ -391,3 +391,52 @@ footer {
   margin-top: auto;
   padding-top: 25px;
 }
+/* CONTACT SECTION POLISH */
+.contact {
+  text-align: center;
+  padding: 110px 8%;
+  background: #142b4a;
+  color: white;
+}
+
+.contact .eyebrow {
+  color: #65c3f5;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.contact h2 {
+  max-width: 850px;
+  margin: 0 auto 25px;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+}
+
+.contact > p:not(.eyebrow) {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: #d5e0ed;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.contact .primary-button {
+  display: inline-block;
+  background: #2798df;
+  color: white;
+  padding: 17px 30px;
+  border-radius: 5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.contact .primary-button:hover {
+  background: #167bbd;
+}
+
+.contact .contact-note {
+  margin-top: 28px !important;
+  font-size: 14px !important;
+}
