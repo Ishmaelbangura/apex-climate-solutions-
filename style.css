@@ -329,3 +329,27 @@ footer {
     padding: 75px 7%;
   }
 }
+
+/* SERVICE CARD FINISHING TOUCHES */
+
+.services .service-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e3f3ff;
+  color: #168bd0;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.services .service-link {
+  display: inline-block;
+  color: #168bd0;
+  font-size: 14px;
+  font-weight: 800;
+  margin-top: 5px;
+}
