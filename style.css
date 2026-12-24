@@ -529,12 +529,7 @@ footer {
   font-weight: 700;
 }
 
-@media (max-width: 768px) {
-  .trust-strip {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
-}
+
 /* TRUST STRIP */
 .trust-strip {
   display: grid;
