@@ -457,3 +457,32 @@ footer {
   background: #106fae;
   transform: translateY(-2px);
 }
+/* HEADER REFINEMENT */
+.header {
+  padding: 25px 5%;
+  gap: 18px;
+}
+
+.logo {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.nav {
+  gap: 24px;
+  flex: 1;
+  justify-content: center;
+}
+
+.header-phone {
+  white-space: nowrap;
+  color: #142b4a;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.header-button {
+  white-space: nowrap;
+  padding: 14px 20px;
+}
